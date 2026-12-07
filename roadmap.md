@@ -8,4 +8,5 @@
 - [x] Diagramas UML
 - [x] Rodar testes e conferir build
 - [x] Conferir o app no navegador (mapa, filtros, busca, formulário, mobile)
-- [ ] Publicar no GitHub (ação do aluno: Project settings → Git)
+- [x] GitHub conectado — código enviado pela sincronização do Lovable (conferir o cartão de status em Settings → Git)
+- [ ] Importar o repositório na Vercel (Build `npm run build`, Output vazio, `NITRO_PRESET = vercel`)
